@@ -1,0 +1,11 @@
+Student_ID,Name,Gender,Math,Science,English,Attendance,Average,Performance
+1,Aarav,Male,85,90,78,92,84.33333333333333,Good
+2,Diya,Female,92,88,95,96,91.66666666666667,Excellent
+3,Rohan,Male,65,70,68,75,67.66666666666667,Average
+4,Ananya,Female,78,85,82,89,81.66666666666667,Good
+5,Vivaan,Male,55,60,58,65,57.666666666666664,Needs Improvement
+6,Isha,Female,95,93,97,98,95.0,Excellent
+7,Arjun,Male,72,75,70,80,72.33333333333333,Average
+8,Meera,Female,88,91,86,94,88.33333333333333,Good
+9,Kabir,Male,60,65,62,70,62.333333333333336,Average
+10,Sara,Female,90,87,92,95,89.66666666666667,Good
